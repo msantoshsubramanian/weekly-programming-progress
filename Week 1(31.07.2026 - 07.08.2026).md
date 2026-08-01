@@ -82,7 +82,7 @@ else:
     result = n%9
     print(9 if result == 0 else result)
 ```
-c
+
 
 
 
